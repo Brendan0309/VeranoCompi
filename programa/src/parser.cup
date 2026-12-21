@@ -1,0 +1,29 @@
+/* parser.cup
+   Objetivo: declarar los terminales del lenguaje para que CUP genere
+   sym.java (codigos de token) y parser.java.
+   Entrada: este archivo. Salida: sym.java y parser.java.
+   Restriccion: en esta fase no hay gramatica; solo una produccion vacia. */
+
+/* Palabras reservadas */
+terminal GLOB, LOC, GIFT, NAVIDAD, COAL;
+terminal IF, ELIF, ELSE, SWITCH, CASE, DEFAULT;
+terminal LOOP, EXIT, WHEN, END, RETURN, BREAK;
+terminal SHOW, GET, POT, MOD;
+
+/* Tipos de datos */
+terminal TIPO_INT, TIPO_FLOAT, TIPO_BOOL, TIPO_CHAR, TIPO_STRING;
+
+/* Simbolos y operadores */
+terminal ABRE_BLOQUE, CIERRA_BLOQUE, ABRE_INDICE, CIERRA_INDICE;
+terminal ABRE_PAR, CIERRA_PAR, COMA, ASIGNA, FIN_SENT;
+terminal SUMA, RESTA, MULT, DIV, DIV_ENT, INCR, DECR;
+terminal MENOR, MENOR_IGUAL, MAYOR, MAYOR_IGUAL, IGUAL, DIFERENTE;
+terminal AND, OR, NOT;
+
+/* Identificador y literales: llevan el lexema como valor */
+terminal String ID, LIT_INT, LIT_FLOAT, LIT_BOOL, LIT_CHAR, LIT_STRING;
+
+non terminal programa;
+start with programa;
+
+programa ::= ;
