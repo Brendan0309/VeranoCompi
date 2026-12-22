@@ -1,0 +1,7 @@
+loc int edad Ͱ 25 »
+loc float precio Ͱ 15.75 »
+loc bool activo Ͱ true »
+show є "Hola mundo" э »
+get є edad э »
+loc x @ show »
+get x »
