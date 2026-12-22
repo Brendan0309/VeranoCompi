@@ -1,0 +1,12 @@
+loc x @ show 901 »
+show є 101 э »
+007 show 902 »
+show є 102 э »
+10.50 show 903 »
+show є 103 э »
+'ab' show 904 »
+show є 104 э »
+"sin cierre show 905 »
+show є 105 э »
+¡ Comentario sin cierre
+show є 906 э »

@@ -25,5 +25,9 @@ terminal String ID, LIT_INT, LIT_FLOAT, LIT_BOOL, LIT_CHAR, LIT_STRING;
 
 non terminal programa;
 start with programa;
-
+/*
+  Se define una producción inicial vacía para permitir
+  la generación de las clases sym.java y parser.java
+  mediante CUP.
+ */
 programa ::= ;

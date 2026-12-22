@@ -1,7 +1,41 @@
-loc int edad Ͱ 25 »
-loc float precio Ͱ 15.75 »
-loc bool activo Ͱ true »
-show є "Hola mundo" э »
-get є edad э »
-loc x @ show »
-get x »
+| Prueba léxica completa
+glob int limite Ͱ 12 »
+gift int sumar є int a, int b э ¿
+    return a + b »
+?
+gift coal navidad є э ¿
+    loc int x Ͱ 4 »
+    loc float medida Ͱ 2.75 »
+    loc bool listo Ͱ true »
+    loc char letra Ͱ 'A' »
+    loc string aviso Ͱ "Feliz Navidad" »
+    loc int tabla ʃ 2 ʅ ʃ 2 ʅ Ͱ ¿ ¿ 1, 2 ?, ¿ 3, 4 ? ? »
+    get є x э »
+    x Ͱ sumar є x, 2 э »
+    x Ͱ x - 1 * 2 »
+    medida Ͱ medida / 2.5 »
+    x Ͱ limite // 2 »
+    x Ͱ x mod 3 »
+    x Ͱ x pot 2 »
+    ++x »
+    --x »
+    ¡ El analizador debe ignorar todo este comentario
+      incluyendo @, // y las palabras if y show. !
+    listo Ͱ є listo э λ є true э »
+    listo Ͱ є listo э θ є false э »
+    listo Ͱ Σ є listo э »
+    if є ʃ x ʅ < ʃ limite ʅ э ¿ show є aviso э » ?
+    elif є ʃ x ʅ <= ʃ limite ʅ э ¿ show є x э » ?
+    else ¿ show є medida э » ?
+    listo Ͱ ʃ x ʅ > ʃ 0 ʅ »
+    listo Ͱ ʃ x ʅ >= ʃ 1 ʅ »
+    listo Ͱ ʃ x ʅ != ʃ limite ʅ »
+    loop
+        ++x »
+        exit when ʃ x ʅ = ʃ limite ʅ »
+    end loop »
+    switch є x э ¿
+        case 1 ¿ show є aviso э » break » ?
+        default ¿ show є x э » break » ?
+    ?
+?

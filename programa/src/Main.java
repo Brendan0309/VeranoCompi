@@ -9,11 +9,39 @@ import java_cup.runtime.Symbol;
 
 import static java.nio.charset.StandardCharsets.UTF_8;
 
+
+/**
+   Objetivo:
+   Ejecutar el analizador léxico y generar los archivos
+   resultado para los tokens y errores encontrados.
+  
+   Entrada:
+   Ruta de un archivo fuente de texto en formato UTF-8,
+   proporcionada mediante la línea de comandos.
+  
+   Salida:
+   - resultados/tokens.txt con el tipo, lexema, línea y columna.
+   - resultados/errores.txt con los errores léxicos encontrados.
+  
+   Restricciones:
+   Se debe proporcionar un único archivo existente y legible.
+   El archivo fuente debe ser diferente de los archivos de salida.
+   Cada ejecución sobrescribe los resultados anteriores.
+ */
 public class Main {
     private static final Path TOKENS = Path.of("resultados", "tokens.txt");
     private static final Path ERRORES = Path.of("resultados", "errores.txt");
 
-    /** Recibe una ruta de entrada. Los errores de uso o de archivos dan código 1. */
+/**
+   Valida los argumentos recibidos, comprueba el archivo
+   fuente y prepara el directorio de resultados.
+  
+   Argumentos de ejecución. Debe contener
+   únicamente la ruta del archivo fuente.
+  
+   Finaliza con código 1 si los argumentos son incorrectos
+   o se presenta un error de acceso a los archivos.
+ */
     public static void main(String[] args) {
         if (args.length != 1) {
             System.err.println("Uso: java -cp \"programa/bin;programa/lib/*\" Main pruebas/entrada.txt");
@@ -41,7 +69,13 @@ public class Main {
         }
     }
 
-    /** Lee la fuente, escribe los tokens y consulta los errores incluso si ocurren al final. */
+    /**
+      Procesa el archivo fuente mediante el analizador léxico.
+      Obtiene los tokens hasta alcanzar el final del archivo,
+      registra sus atributos y recupera los errores encontrados.
+     
+      Ruta del archivo que se desea analizar.
+     */
     private static void analizar(Path fuente) throws IOException {
         int cantidad = 0;
         List<String> errores;
