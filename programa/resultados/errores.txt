@@ -1,0 +1,6 @@
+Error lexico en linea 1, columna 7: Caracter no reconocido -> @
+Error lexico en linea 3, columna 1: Numero con ceros a la izquierda -> 007
+Error lexico en linea 5, columna 1: Flotante con ceros al final -> 10.50
+Error lexico en linea 7, columna 1: Literal char mal formado -> 'ab'
+Error lexico en linea 9, columna 1: String sin cerrar -> "sin cierre show 905 »
+Error lexico en linea 11, columna 1: Comentario multilinea sin cerrar -> ¡...

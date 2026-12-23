@@ -3,7 +3,7 @@
 // source: src/scanner.flex
 
 /* scanner.flex
-   Objetivo: analizador lexico del lenguaje (Proyecto 1, Compiladores).
+   Objetivo: analizador lexico del lenguaje.
    Entrada: archivo fuente de texto. Salida: objetos Symbol de CUP
    (tipo, linea, columna y lexema). */
 import java_cup.runtime.*;
@@ -440,7 +440,7 @@ class Lexer implements java_cup.runtime.Scanner {
   }
 
   /* Modo panico: registra el error del token actual y descarta el resto
-     de la linea (estado SALTAR_LINEA); el analisis sigue en la siguiente. */
+     de la linea (estado SALTAR_LINEA); el analisis sigue en la siguiente linea. */
   private void reportarError(String mensaje) {
     registrarError(mensaje, yyline + 1, yycolumn + 1, yytext());
     yybegin(SALTAR_LINEA);

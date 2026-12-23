@@ -1,0 +1,16 @@
+Instituto Tecnológico de Costa Rica
+Ingeniería en Computación
+
+Curso: Compiladores e Intérpretes
+Periodo lectivo: Verano 2026
+Grupo: 60
+
+Estudiantes:
+- Marcelo Gómez Cordero - Carné: 2022136492
+- Brendan Ramírez Campos - Carné: 2024083130
+
+Proyecto Programado #1 - Análisis Léxico
+
+Fecha de entrega: 24 de diciembre de 2026
+
+Estatus de la entrega: Excelente
